@@ -1,4 +1,4 @@
-# Sephora Catalog Analysis (2023)
+# Sephora Catalog Analysis
 Exploratory Data Analysis on Pricing, Brand Exclusivity, Sales Channels, and Inventory Health
 
 ![Dashboard](dashboard.png)
